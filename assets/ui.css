@@ -534,7 +534,7 @@ section h2.display .o{color:inherit}
 .anchor-compat{display:block;position:relative;top:-80px;height:0}
 .road .stake{display:block;margin-top:10px;font-size:16px;line-height:1.5;color:var(--soft);max-width:30ch;padding-right:12px}
 #stakes .road b{font-size:30px}
-.story-so-far .chapters{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.story-so-far .chapters{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .chapter-card,.chapter-next{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--white);border:1px solid #4a3c30;border-radius:14px;overflow:hidden;background:var(--surface)}
 .chapter-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
 .chapter-no{display:block;margin:18px 18px 0;font-size:14px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}

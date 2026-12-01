@@ -1,23 +1,7 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "near": "35 miles of San Diego",
  "races": [
-  {
-   "id": "rsu-201479",
-   "name": "Coffee Lovers Run 5K/10K/13.1 San Diego",
-   "date": "2026-11-28",
-   "end": "2026-11-28",
-   "city": "San Diego",
-   "distances": [
-    "5K",
-    "10K",
-    "Half"
-   ],
-   "other": [],
-   "start": "07:30",
-   "url": "https://runsignup.com/Race/CA/SanDiego/CoffeeLoversRun5K10KSANDIEGO1128?aflt_token=O6rN4pQ1wUO93gOcx0Dr7ES8b7Jy1T4y",
-   "source": "RunSignup"
-  },
   {
    "id": "rsu-193834",
    "name": "Festival Of Lights Run",

@@ -222,7 +222,7 @@ def report_page(r, nxt, prog):
     <p class="kicker">The next chapter</p>
     <h2 class="display">Sunday is <span class="o">the long run.</span></h2>
     {FORM.format(id='race', button='Get the Sunday letter')}
-    <p class="note" style="margin-top:18px">Numbers from my Garmin (chest-strap heart rate). Not medical advice; the coaches are AI characters.</p>
+    <p class="note" style="margin-top:18px">Numbers from my Garmin (chest-strap heart rate). Not medical advice.</p>
   </div>
 </section>
 """ + FOOT

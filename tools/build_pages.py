@@ -226,7 +226,7 @@ def episode_page(e):
       <h1 class="display">{esc(e['title'])}</h1>
       <p class="lead">{esc(e['description'])}</p>
       <p class="fine">Published <time datetime="{e['date']}">{date_h}</time> · By <a href="/#tyler">Tyler Stewart</a></p>
-      <p class="fine">Animated AI characters and voices. My real training.</p>
+      <p class="fine">Animated from my real training.</p>
       <a class="more" href="#behind-episode">The real numbers behind it <span aria-hidden="true">↓</span></a>
     </div>
   </div>
@@ -286,7 +286,7 @@ def coach_page(qs=()):
     <p><b>Rook</b> is the head coach. When the others want different things from the same week, he says one line, and that's the call.</p>
     <h2>When the coaches disagree</h2>
     <p>Rook settles every clash in the same order. What I say and any pain I report come first, then the race in Chicago, then my weight, then strength. So when Bo wants heavy legs the day before a hard run, the run wins, and Bo takes it better than you'd think.</p>
-    <p>The plan comes from the research. Every change is written down with the rule behind it. The coaches are AI characters, and this is my personal setup, not medical or nutrition advice.</p>
+    <p>The plan comes from the research. Every change is written down with the rule behind it. These are my AI coaches, and this is my personal setup, not medical or nutrition advice.</p>
     <h2>What a number can’t tell them</h2>
     <p>A slower pace can mean a hill, a walk or a tired runner. They have to read the pace, cadence and terrain together. They still need me to report pain. A watch estimate is evidence to check, never a race result or a promise that I’m ready.</p>
     <p><a href="/coaches/">Read each coach’s data and latest call</a></p>
@@ -331,7 +331,7 @@ def privacy_page():
     <h2>Getting off the list</h2>
     <p>Every email has an unsubscribe link at the bottom. Or write to <a href="mailto:hello@tothefinish.ai">hello@tothefinish.ai</a> and I'll take you off and delete what you sent.</p>
     <h2>The coaches</h2>
-    <p>Rook, Kai, Bo, Juno and Mo are AI characters. This is my personal coaching setup, and nothing here is medical or nutrition advice.</p>
+    <p>Rook, Kai, Bo, Juno and Mo are my AI coaches. This is my personal coaching setup, and nothing here is medical or nutrition advice.</p>
     <h2>Questions</h2>
     <p>Write to <a href="mailto:hello@tothefinish.ai">hello@tothefinish.ai</a>.</p>
   </div>
@@ -384,7 +384,7 @@ def question_page(q, all_q):
 </header>
 <section>
   <div class="wrap prose">{out}
-    <p class="note">By <a href="/#tyler" rel="author">Tyler Stewart</a>. Numbers from my Garmin (chest-strap heart rate). Not medical or nutrition advice; the coaches are AI characters.</p>
+    <p class="note">By <a href="/#tyler" rel="author">Tyler Stewart</a>. Numbers from my Garmin (chest-strap heart rate). Not medical or nutrition advice.</p>
   </div>
 </section>
 <section>
