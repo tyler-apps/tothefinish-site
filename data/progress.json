@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-12",
  "goal": "2:59:59",
  "start": {
   "date": "2026-10-19",
   "marathon": "4:39:49"
  },
  "now": {
-  "date": "2026-11-29",
-  "marathon": "4:24:24"
+  "date": "2026-12-12",
+  "marathon": "4:22:24"
  },
- "to_go_s": 5065,
+ "to_go_s": 4945,
  "gap": [
   {
    "date": "2026-10-19",
@@ -178,6 +178,58 @@
   {
    "date": "2026-11-29",
    "marathon": "4:24:24"
+  },
+  {
+   "date": "2026-11-30",
+   "marathon": "4:24:53"
+  },
+  {
+   "date": "2026-12-01",
+   "marathon": "4:24:48"
+  },
+  {
+   "date": "2026-12-02",
+   "marathon": "4:24:49"
+  },
+  {
+   "date": "2026-12-03",
+   "marathon": "4:22:08"
+  },
+  {
+   "date": "2026-12-04",
+   "marathon": "4:22:08"
+  },
+  {
+   "date": "2026-12-05",
+   "marathon": "4:21:58"
+  },
+  {
+   "date": "2026-12-06",
+   "marathon": "4:21:45"
+  },
+  {
+   "date": "2026-12-07",
+   "marathon": "4:21:45"
+  },
+  {
+   "date": "2026-12-08",
+   "marathon": "4:21:45"
+  },
+  {
+   "date": "2026-12-09",
+   "marathon": "4:21:48"
+  },
+  {
+   "date": "2026-12-10",
+   "marathon": "4:22:21"
+  },
+  {
+   "date": "2026-12-11",
+   "marathon": "4:22:24"
+  },
+  {
+   "date": "2026-12-12",
+   "marathon": "4:22:24"
   }
  ],
  "engine": [
@@ -378,7 +430,7 @@
   "time": "1:32:31",
   "date": "2024-06-02"
  },
- "vo2max": 48.2,
+ "vo2max": 48.3,
  "year": [
   {
    "week": 4,
@@ -392,21 +444,21 @@
    "monday": "2026-11-23",
    "plan": 33,
    "done": 32.5,
-   "current": true
+   "current": false
   },
   {
    "week": 6,
    "monday": "2026-11-30",
    "plan": 37,
-   "done": null,
+   "done": 25.7,
    "current": false
   },
   {
    "week": 7,
    "monday": "2026-12-07",
-   "plan": 39,
-   "done": null,
-   "current": false
+   "plan": 34,
+   "done": 4.0,
+   "current": true
   },
   {
    "week": 8,
@@ -425,14 +477,14 @@
   {
    "week": 10,
    "monday": "2026-12-28",
-   "plan": 42,
+   "plan": 37,
    "done": null,
    "current": false
   },
   {
    "week": 11,
    "monday": "2027-01-04",
-   "plan": 46,
+   "plan": 39,
    "done": null,
    "current": false
   },
@@ -446,14 +498,14 @@
   {
    "week": 13,
    "monday": "2027-01-18",
-   "plan": 47,
+   "plan": 48,
    "done": null,
    "current": false
   },
   {
    "week": 14,
    "monday": "2027-01-25",
-   "plan": 46,
+   "plan": 45,
    "done": null,
    "current": false
   },
@@ -746,13 +798,6 @@
  ],
  "races": [
   {
-   "name": "First 5K",
-   "date": "2026-12-26",
-   "today": "23:43",
-   "goal": null,
-   "target": "22:40"
-  },
-  {
    "name": "5K",
    "date": "2027-02-07",
    "today": "23:43",
@@ -762,21 +807,21 @@
   {
    "name": "10K",
    "date": "2027-05-15",
-   "today": "50:48",
+   "today": "50:31",
    "goal": null,
    "target": "40:00"
   },
   {
    "name": "Half marathon",
    "date": "2027-09-05",
-   "today": "1:57:25",
+   "today": "1:56:43",
    "goal": null,
    "target": "1:24:30"
   },
   {
    "name": "Chicago Marathon",
    "date": "2027-10-10",
-   "today": "4:24:24",
+   "today": "4:22:24",
    "goal": "2:59:59",
    "target": null
   }
@@ -866,6 +911,16 @@
    "monday": "2026-11-23",
    "mpb": 1.098,
    "n": 19
+  },
+  {
+   "monday": "2026-11-30",
+   "mpb": 1.068,
+   "n": 18
+  },
+  {
+   "monday": "2026-12-07",
+   "mpb": 1.035,
+   "n": 15
   }
  ],
  "vdot": {
@@ -1088,12 +1143,6 @@
   ],
   "targets": [
    {
-    "date": "2026-12-26",
-    "name": "First 5K",
-    "target": "22:40",
-    "vdot": 43.0
-   },
-   {
     "date": "2027-02-07",
     "name": "5K",
     "target": "21:30",
@@ -1123,7 +1172,7 @@
   "best": 49.2
  },
  "system": {
-  "runs_total": 448,
+  "runs_total": 454,
   "runs_by_month": [
    {
     "month": "2024-05",
@@ -1239,7 +1288,11 @@
    },
    {
     "month": "2026-11",
-    "n": 23
+    "n": 24
+   },
+   {
+    "month": "2026-12",
+    "n": 5
    }
   ],
   "decisions": [
@@ -1255,24 +1308,34 @@
    },
    {
     "monday": "2026-11-23",
-    "kai": 13,
+    "kai": 17,
     "rook": 3
+   },
+   {
+    "monday": "2026-11-30",
+    "kai": 8,
+    "rook": 2
+   },
+   {
+    "monday": "2026-12-07",
+    "kai": 6,
+    "rook": 4
    }
   ],
-  "decisions_total": 123,
-  "watch_days": 69,
-  "hilly_laps": 5190,
+  "decisions_total": 147,
+  "watch_days": 59,
+  "hilly_laps": 5255,
   "calls": [
    {
     "coach": "Kai",
-    "auto": 51,
-    "called": 24,
+    "auto": 69,
+    "called": 27,
     "yours": 7
    },
    {
     "coach": "Bo",
     "auto": 0,
-    "called": 16,
+    "called": 18,
     "yours": 0
    },
    {
@@ -1290,15 +1353,15 @@
    {
     "coach": "Rook",
     "auto": 0,
-    "called": 11,
+    "called": 12,
     "yours": 0
    }
   ],
   "calls_since": "2026-11-09",
   "zones": [
    90,
-   108,
-   120,
+   107,
+   129,
    152,
    164
   ],
@@ -1308,141 +1371,138 @@
  "mo": {
   "sleep": [
    {
-    "date": "2026-11-16",
-    "hours": 7.5,
-    "broken": false
-   },
-   {
-    "date": "2026-11-17",
-    "hours": 8.3,
-    "broken": false
-   },
-   {
-    "date": "2026-11-18",
-    "hours": 5.3,
-    "broken": true
-   },
-   {
-    "date": "2026-11-19",
-    "hours": 5.9,
-    "broken": true
-   },
-   {
-    "date": "2026-11-20",
-    "hours": 7.2,
-    "broken": false
-   },
-   {
-    "date": "2026-11-21",
-    "hours": 6.6,
-    "broken": true
-   },
-   {
-    "date": "2026-11-22",
-    "hours": 6.2,
-    "broken": false
-   },
-   {
-    "date": "2026-11-23",
-    "hours": 8.2,
-    "broken": true
-   },
-   {
-    "date": "2026-11-24",
-    "hours": 5.8,
-    "broken": true
-   },
-   {
-    "date": "2026-11-25",
-    "hours": 6.8,
-    "broken": false
-   },
-   {
-    "date": "2026-11-26",
-    "hours": 5.7,
-    "broken": true
-   },
-   {
-    "date": "2026-11-27",
-    "hours": 5.8,
-    "broken": false
-   },
-   {
-    "date": "2026-11-28",
-    "hours": 6.2,
-    "broken": true
-   },
-   {
     "date": "2026-11-29",
     "hours": 6.2,
     "broken": true
-   }
-  ],
-  "sleep_avg7": 6.4,
-  "sleep_7plus": 1,
-  "sleep_worn7": 7,
-  "easy": [
-   {
-    "monday": "2026-10-12",
-    "easy": 43,
-    "steady": 57,
-    "hard": 0,
-    "minutes": 176
    },
    {
+    "date": "2026-11-30",
+    "hours": 7.3,
+    "broken": true
+   },
+   {
+    "date": "2026-12-01",
+    "hours": 7.3,
+    "broken": false
+   },
+   {
+    "date": "2026-12-02",
+    "hours": 7.3,
+    "broken": false
+   },
+   {
+    "date": "2026-12-03",
+    "hours": 7.3,
+    "broken": true
+   },
+   {
+    "date": "2026-12-04",
+    "hours": 3.5,
+    "broken": false
+   },
+   {
+    "date": "2026-12-05",
+    "hours": 6.5,
+    "broken": false
+   },
+   {
+    "date": "2026-12-06",
+    "hours": 6.0,
+    "broken": false
+   },
+   {
+    "date": "2026-12-07",
+    "hours": 6.4,
+    "broken": false
+   },
+   {
+    "date": "2026-12-08",
+    "hours": null,
+    "broken": false
+   },
+   {
+    "date": "2026-12-09",
+    "hours": null,
+    "broken": false
+   },
+   {
+    "date": "2026-12-10",
+    "hours": 6.4,
+    "broken": false
+   },
+   {
+    "date": "2026-12-11",
+    "hours": null,
+    "broken": false
+   },
+   {
+    "date": "2026-12-12",
+    "hours": null,
+    "broken": false
+   }
+  ],
+  "sleep_avg7": 6.3,
+  "sleep_7plus": 0,
+  "sleep_worn7": 3,
+  "easy": [
+   {
     "monday": "2026-10-19",
-    "easy": 40,
-    "steady": 60,
+    "easy": 82,
+    "steady": 18,
     "hard": 0,
     "minutes": 324
    },
    {
     "monday": "2026-10-26",
-    "easy": 86,
-    "steady": 14,
+    "easy": 87,
+    "steady": 13,
     "hard": 0,
     "minutes": 204
    },
    {
     "monday": "2026-11-02",
-    "easy": 65,
-    "steady": 35,
+    "easy": 84,
+    "steady": 16,
     "hard": 0,
     "minutes": 319
    },
    {
     "monday": "2026-11-09",
-    "easy": 63,
-    "steady": 37,
+    "easy": 91,
+    "steady": 9,
     "hard": 0,
     "minutes": 305
    },
    {
     "monday": "2026-11-16",
-    "easy": 71,
-    "steady": 29,
+    "easy": 93,
+    "steady": 7,
     "hard": 0,
     "minutes": 425
    },
    {
     "monday": "2026-11-23",
-    "easy": 72,
-    "steady": 24,
+    "easy": 88,
+    "steady": 9,
     "hard": 4,
     "minutes": 453
+   },
+   {
+    "monday": "2026-11-30",
+    "easy": 96,
+    "steady": 4,
+    "hard": 0,
+    "minutes": 376
+   },
+   {
+    "monday": "2026-12-07",
+    "easy": 90,
+    "steady": 9,
+    "hard": 0,
+    "minutes": 64
    }
   ],
   "spike": [
-   {
-    "date": "2026-10-13",
-    "minutes": 35,
-    "cap": 50
-   },
-   {
-    "date": "2026-10-16",
-    "minutes": 85,
-    "cap": 50
-   },
    {
     "date": "2026-10-18",
     "minutes": 55,
@@ -1612,11 +1672,41 @@
     "date": "2026-11-29",
     "minutes": 113,
     "cap": 115
+   },
+   {
+    "date": "2026-11-30",
+    "minutes": 81,
+    "cap": 125
+   },
+   {
+    "date": "2026-12-01",
+    "minutes": 72,
+    "cap": 125
+   },
+   {
+    "date": "2026-12-03",
+    "minutes": 54,
+    "cap": 125
+   },
+   {
+    "date": "2026-12-05",
+    "minutes": 59,
+    "cap": 125
+   },
+   {
+    "date": "2026-12-06",
+    "minutes": 111,
+    "cap": 125
+   },
+   {
+    "date": "2026-12-09",
+    "minutes": 64,
+    "cap": 125
    }
   ],
   "next_cap": 125,
   "next_cap_mi": 8.8,
-  "easy_top": 119,
+  "easy_top": 128,
   "hard_from": 152
  },
  "bo": {
@@ -1652,45 +1742,45 @@
  "juno": {
   "week": [
    {
-    "date": "2026-11-29",
+    "date": "2026-12-12",
+    "carbs": 172,
+    "protein": 181,
+    "work": "easy"
+   },
+   {
+    "date": "2026-12-13",
     "carbs": 238,
     "protein": 198,
     "work": "long"
    },
    {
-    "date": "2026-11-30",
-    "carbs": 151,
-    "protein": 198,
-    "work": "easy"
-   },
-   {
-    "date": "2026-12-01",
-    "carbs": 216,
-    "protein": 199,
-    "work": "hard"
-   },
-   {
-    "date": "2026-12-02",
-    "carbs": 155,
-    "protein": 180,
-    "work": "easy"
-   },
-   {
-    "date": "2026-12-03",
-    "carbs": 124,
-    "protein": 197,
+    "date": "2026-12-14",
+    "carbs": 14,
+    "protein": 190,
     "work": "rest"
    },
    {
-    "date": "2026-12-04",
-    "carbs": 261,
-    "protein": 203,
-    "work": "hard"
+    "date": "2026-12-15",
+    "carbs": 14,
+    "protein": 190,
+    "work": "easy"
    },
    {
-    "date": "2026-12-05",
-    "carbs": 172,
-    "protein": 181,
+    "date": "2026-12-16",
+    "carbs": 14,
+    "protein": 182,
+    "work": "easy"
+   },
+   {
+    "date": "2026-12-17",
+    "carbs": 14,
+    "protein": 190,
+    "work": "easy"
+   },
+   {
+    "date": "2026-12-18",
+    "carbs": 14,
+    "protein": 190,
     "work": "easy"
    }
   ]
@@ -1732,27 +1822,26 @@
    }
   ]
  },
- "to_go_txt": "1:24:25",
+ "to_go_txt": "1:22:25",
  "lines": {
-  "rook": "Tyler, 1:24:25 to find. The watch will wobble. Dec 26, the 5K, is the next number that counts. What you tell me stays at the top of the board.",
+  "rook": "Tyler, 1:22:25 to find. The watch will wobble. Feb 7, the 5K, is the next number that counts. What you tell me stays at the top of the board.",
   "kai_eff": "Flat, Tyler. Mission Trails dirt hides it for now. This line moves on the days you let me slow you down, and we both know which days those are.",
-  "kai_vdot": "40.5 on paper. 49.2 the day you ran 1:32. Dec 26, the 5K, we get a real dot. Until then, the dirt.",
+  "kai_vdot": "40.5 on paper. 49.2 the day you ran 1:32. Feb 7, the 5K, we get a real dot. Until then, the dirt.",
   "kai_engine": "6:42, Tyler. Your pace, your file. The way back to it is easy dirt at Mission Trails and Fridays on the Serra Trail.",
-  "kai_year": "33 this week, 90 in August. I want every one of them, and I want most of them slow.",
-  "mo_easy": "71% easy last week. Kai's number is 80. Mine is what the other 29% cost you the next morning, Tyler.",
+  "kai_year": "34 this week, 90 in August. I want every one of them, and I want most of them slow.",
+  "mo_easy": "96% easy last week. The number is 80. Good. Keep it boring, Tyler.",
   "mo_spike": "Your ceiling right now is about 8.8 miles: ten percent past your longest run of the last 30 days. Anything longer waits until a long run earns it. I'll be the one saying no.",
-  "mo_sleep": "1 of the last 7 nights reached seven hours. Average 6.4. Sleep is the cheapest recovery there is, Tyler, and it's the one you're short on. What took the missing hours?",
   "bo": "Tyler! 295 on the box squat. Run first, then we lift, hours apart. That's the deal.",
-  "juno": "Tyler. 238 grams of carbs on the hard and long days, 150 on the rest. You'll want to skip the banana before Tuesday's run because it's early and you're not hungry. Don't."
+  "juno": "Tyler. From Monday it's under 50 grams of carbs a day until Feb 7, and not one gram inside a run until Jan 12. Low carb is not less food. Eat the fat on the steak."
  },
  "coaches": {
   "Kai": {
    "studies": 75,
-   "live": 448
+   "live": 454
   },
   "Mo": {
    "studies": 188,
-   "live": 170
+   "live": 179
   },
   "Bo": {
    "studies": 40,
@@ -1764,7 +1853,7 @@
   },
   "Rook": {
    "studies": 167,
-   "live": 72
+   "live": 78
   },
   "all_studies": 622
  }
