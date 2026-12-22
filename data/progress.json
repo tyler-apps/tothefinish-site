@@ -513,35 +513,35 @@
   {
    "week": 10,
    "monday": "2026-12-28",
-   "plan": 37,
+   "plan": 24,
    "done": null,
    "current": false
   },
   {
    "week": 11,
    "monday": "2027-01-04",
-   "plan": 39,
+   "plan": 28,
    "done": null,
    "current": false
   },
   {
    "week": 12,
    "monday": "2027-01-11",
-   "plan": 36,
+   "plan": 30,
    "done": null,
    "current": false
   },
   {
    "week": 13,
    "monday": "2027-01-18",
-   "plan": 48,
+   "plan": 34,
    "done": null,
    "current": false
   },
   {
    "week": 14,
    "monday": "2027-01-25",
-   "plan": 45,
+   "plan": 36,
    "done": null,
    "current": false
   },
@@ -1374,18 +1374,18 @@
    },
    {
     "monday": "2026-12-21",
-    "kai": 1,
-    "rook": 0
+    "kai": 2,
+    "rook": 2
    }
   ],
-  "decisions_total": 161,
+  "decisions_total": 164,
   "watch_days": 48,
   "hilly_laps": 5282,
   "calls": [
    {
     "coach": "Kai",
-    "auto": 80,
-    "called": 28,
+    "auto": 81,
+    "called": 29,
     "yours": 7
    },
    {
@@ -1397,7 +1397,7 @@
    {
     "coach": "Juno",
     "auto": 0,
-    "called": 9,
+    "called": 10,
     "yours": 4
    },
    {
@@ -1783,38 +1783,38 @@
    },
    {
     "date": "2026-12-22",
-    "carbs": 14,
-    "protein": 190,
+    "carbs": 110,
+    "protein": 194,
     "work": "easy"
    },
    {
     "date": "2026-12-23",
-    "carbs": 14,
-    "protein": 182,
+    "carbs": 110,
+    "protein": 176,
     "work": "easy"
    },
    {
     "date": "2026-12-24",
-    "carbs": 14,
-    "protein": 190,
+    "carbs": 110,
+    "protein": 194,
     "work": "easy"
    },
    {
     "date": "2026-12-25",
-    "carbs": 14,
-    "protein": 190,
+    "carbs": 110,
+    "protein": 194,
     "work": "easy"
    },
    {
     "date": "2026-12-26",
-    "carbs": 14,
-    "protein": 182,
+    "carbs": 172,
+    "protein": 181,
     "work": "easy"
    },
    {
     "date": "2026-12-27",
-    "carbs": 14,
-    "protein": 186,
+    "carbs": 238,
+    "protein": 198,
     "work": "long"
    }
   ]
@@ -1867,11 +1867,11 @@
   "mo_spike": "Your ceiling right now is about 8.8 miles: ten percent past your longest run of the last 30 days. Anything longer waits until a long run earns it. I'll be the one saying no.",
   "mo_sleep": "2 of the last 5 nights reached seven hours. Average 6.5. Sleep is the cheapest recovery there is, Tyler, and it's the one you're short on. What took the missing hours?",
   "bo": "Tyler! 295 on the box squat. Run first, then we lift, hours apart. That's the deal.",
-  "juno": "Tyler. 14 grams of carbs on the hard and long days, 14 on the rest. The banana before a hard run is not optional."
+  "juno": "Tyler. 238 grams of carbs on the hard and long days, 104 on the rest. The banana before a hard run is not optional."
  },
  "coaches": {
   "Kai": {
-   "studies": 75,
+   "studies": 78,
    "live": 459
   },
   "Mo": {
@@ -1888,8 +1888,8 @@
   },
   "Rook": {
    "studies": 167,
-   "live": 81
+   "live": 83
   },
-  "all_studies": 622
+  "all_studies": 625
  }
 }
