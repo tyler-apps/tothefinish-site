@@ -533,7 +533,9 @@ def main():
         "start":D["start"]["marathon"], "startdate":full(D["start"]["date"]), "asof":date.strftime("%b %-d"),
         "togo":f"{gap//3600}:{gap%3600//60:02d}:{gap%60:02d}",
         "weeksleft":max(0,(dt.date(2027,10,10)-dt.date.fromisoformat(TODAY)).days//7),
-        "wkdone":week.get("done") if week.get("done") is not None else "Not recorded", "wkplan":week.get("plan","Not set")}
+        "wkdone":week.get("done") if week.get("done") is not None else "Not recorded", "wkplan":week.get("plan","Not set"),
+        "fivek":next((r["today"] for r in D["races"] if r["date"]=="2027-02-07"),"23:44"),
+        "fivekdays":max(0,(dt.date(2027,2,7)-dt.date.fromisoformat(TODAY)).days)}
     for key,value in values.items():
         h=re.sub(r'(<[^>]+data-k="'+key+r'"[^>]*>)[^<]*(</[^>]+>)',lambda m:m[1]+esc(str(value))+m[2],h)
     h=re.sub(r'The saved numbers above are from [A-Z][a-z]{2} \d{1,2};',f'The saved numbers above are from {date.strftime("%b %-d")};',h)

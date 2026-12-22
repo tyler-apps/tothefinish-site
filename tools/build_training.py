@@ -2,6 +2,7 @@
 """Render the public journal from the allowlisted Brain export, never private sources."""
 import datetime as dt
 import json
+import re
 from pathlib import Path
 from build_pages import ROOT, FOOT, FORM, SITE, VER, esc, head, ld
 
@@ -69,6 +70,19 @@ def row(s):
     return f'''<article class="training-entry" data-kind="{s['kind']}" id="{s['key']}"><div class="training-date"><time datetime="{s['date']}"><span>{d:%b}</span><b>{d.day:02}</b><span>{d:%a}</span></time></div><div class="training-entry-body"><div class="training-entry-top"><p class="training-label">{'Run' if s['kind']=='run' else 'Strength'} · recorded</p><span>{esc(s['source'])}</span></div><h3>{esc(s['title'])}</h3><div class="training-entry-metrics">{metrics}</div><details><summary>Session details{' & coach’s note' if review else ''}</summary><div class="training-detail-content">{detail}</div></details></div></article>'''
 
 
+def home_preview(data):
+    """This week on the homepage: the plan day by day, with what the watch has recorded so far."""
+    week=data['week']; rows=[]
+    for d in week['days']:
+        done=d['run_miles']; plan=d.get('plan') or 'Not set'
+        state=f'{done:g} mi run' if done else ''
+        rows.append(f'<li{" class=\"done\"" if done else ""}><b>{dt.date.fromisoformat(d["date"]):%a}</b><span>{esc(plan)}</span><em>{esc(state)}</em></li>')
+    total=f'<b>{num(week["recorded_miles"])}</b> of {num(week["planned_miles"])} miles run so far'
+    return (f'<span class="training-label" data-training-week>{date(week["start"])} to {date(week["end"])}</span>'
+            f'<ol class="training-plan" data-training-days>{"".join(rows)}</ol><p data-training-total>{total}</p>'
+            f'<a class="more" href="/training/#sessions">See every run</a><p class="training-small" data-training-asof>Watch checked {date(data["as_of"],True)}.</p>')
+
+
 def main():
     data=json.loads((ROOT/'data/training.json').read_text()); week=data['week']
     selected=next((s for s in data['sessions'] if s['key']==data['featured']),None)
@@ -80,6 +94,10 @@ def main():
     out+=f'''<section class="training-log" id="sessions" aria-labelledby="training-log-title"><div class="wrap"><div class="section-intro"><div><p class="kicker">The last four weeks</p><h2 class="display" id="training-log-title">One session<br>at a time.</h2></div><p class="body">Runs come from my Garmin recordings. Strength entries come from the sets I’ve logged. A plan stays a plan until there’s a record of the work.</p></div><div class="training-log-toolbar"><div class="training-filters" role="group" aria-label="Filter recorded sessions" hidden><button type="button" data-filter="all" aria-pressed="true">All sessions</button><button type="button" data-filter="run" aria-pressed="false">Running</button><button type="button" data-filter="strength" aria-pressed="false">Strength</button></div><p id="training-count" role="status" aria-live="polite">{len(data['sessions'])} recorded sessions</p></div><div class="training-entries">{''.join(row(s) for s in data['sessions'])}</div><p id="training-empty" hidden>No sessions of this kind are recorded in this window.</p><p class="training-small training-log-note">{date(data['from_date'])} to {date(data['as_of'],True)}. No routes or private recovery records are shown. Unlogged work and assumed sets are not counted.</p></div></section>'''
     out+=f'''<section class="training-letter"><div class="wrap cols"><div><p class="kicker">The Sunday letter</p><h2 class="display">What the week<br>added up to.</h2><p class="body">The miles, the coaches’ calls and what went sideways. One letter on Sunday.</p></div><div>{FORM.format(id='training',button='Get the Sunday letter')}</div></div></section><script src="/assets/training.js?v={VER}" defer></script>'''+FOOT
     target=ROOT/'training'; target.mkdir(exist_ok=True); (target/'index.html').write_text(out)
+    home=ROOT/'index.html'; h=home.read_text()
+    h,n=re.subn(r'(<!--training-week-->).*?(<!--/training-week-->)',lambda m:m[1]+home_preview(data)+m[2],h,flags=re.S)
+    if n!=1: raise SystemExit('homepage training markers missing')
+    home.write_text(h)
     print(f'Built training journal: {len(data["sessions"])} recorded sessions')
     return data['as_of']
 

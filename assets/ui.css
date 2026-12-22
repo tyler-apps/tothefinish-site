@@ -536,7 +536,7 @@ section h2.display .o{color:inherit}
 #stakes .road b{font-size:30px}
 .story-so-far .chapters{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .chapter-card,.chapter-next{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--white);border:1px solid #4a3c30;border-radius:14px;overflow:hidden;background:var(--surface)}
-.chapter-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.chapter-card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
 .chapter-no{display:block;margin:18px 18px 0;font-size:14px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .chapter-card b,.chapter-next b{display:block;margin:8px 18px 0;font-size:19px;line-height:1.4;font-weight:600}
 .chapter-go{display:block;margin:auto 18px 18px;padding-top:16px;color:var(--orange);font-size:16px;font-weight:600;text-decoration:none}
@@ -642,3 +642,22 @@ section h2.display .o{color:inherit}
  .rt-now b{font-size:60px}.rt-start b,.rt-goal b{font-size:40px}.rt-left b{font-size:52px}
 }
 @media(min-width:861px){.rt{margin-top:56px}}
+
+/* Follow button in the first screen, Dec 21 2026 (Tyler: "a follow button in the first screen"). It is the one solid orange
+   in the hero; the letter form steps down to an outline there and stays orange at the bottom of the page. */
+.hero-follow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:0 0 20px}
+.hero-follow .btn{background:var(--orange);color:var(--ink);min-height:52px;display:inline-flex;align-items:center;padding:0 24px}
+.hero-follow .btn:hover{background:var(--orange);filter:brightness(1.08)}
+#join-hero button{background:transparent;color:var(--white);border:1px solid #5a524a}
+#join-hero button:hover{background:transparent;border-color:var(--orange);filter:none}
+@media(max-width:860px){
+ .tyler-hero .hero-follow{order:3;margin:0}
+ .tyler-hero .hero-follow .btn{width:100%;justify-content:center}
+ .tyler-hero .hero-follow .episode-archive{margin:0 auto}
+ .tyler-hero p.lead{order:4}
+ .tyler-hero .hero-join{order:5}
+ .tyler-hero .hero-letter-note{order:6}
+ .tyler-hero .hero-actions{order:7}
+ .tyler-hero .fine:not(.hero-letter-note){order:8}
+}
+.hero-actions .episode-archive{gap:6px}

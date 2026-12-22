@@ -1,62 +1,141 @@
 {
   "version": 1,
-  "as_of": "2026-12-06",
-  "latest_record": "2026-12-06",
-  "from_date": "2026-11-09",
+  "as_of": "2026-12-21",
+  "latest_record": "2026-12-20",
+  "from_date": "2026-11-24",
   "week": {
-    "start": "2026-11-30",
-    "end": "2026-12-06",
-    "planned_miles": 37.0,
-    "recorded_miles": 25.7,
-    "recorded_runs": 5,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "planned_miles": 20.0,
+    "recorded_miles": 0,
+    "recorded_runs": 0,
     "recorded_strength": 0,
     "days": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-21",
         "future": false,
-        "run_miles": 5.41,
-        "strength": false
-      },
-      {
-        "date": "2026-12-01",
-        "future": false,
-        "run_miles": 5.16,
-        "strength": false
-      },
-      {
-        "date": "2026-12-02",
-        "future": false,
+        "plan": "Rest",
         "run_miles": null,
         "strength": false
       },
       {
-        "date": "2026-12-03",
-        "future": false,
-        "run_miles": 5.02,
-        "strength": false
-      },
-      {
-        "date": "2026-12-04",
-        "future": false,
+        "date": "2026-12-22",
+        "future": true,
+        "plan": "3 mi easy + 6 hill sprints (8 s)",
         "run_miles": null,
         "strength": false
       },
       {
-        "date": "2026-12-05",
-        "future": false,
-        "run_miles": 4.01,
+        "date": "2026-12-23",
+        "future": true,
+        "plan": "3 mi easy",
+        "run_miles": null,
         "strength": false
       },
       {
-        "date": "2026-12-06",
-        "future": false,
-        "run_miles": 6.1,
+        "date": "2026-12-24",
+        "future": true,
+        "plan": "3 mi easy",
+        "run_miles": null,
+        "strength": false
+      },
+      {
+        "date": "2026-12-25",
+        "future": true,
+        "plan": "3 mi easy + 4 strides",
+        "run_miles": null,
+        "strength": false
+      },
+      {
+        "date": "2026-12-26",
+        "future": true,
+        "plan": "3 mi easy",
+        "run_miles": null,
+        "strength": false
+      },
+      {
+        "date": "2026-12-27",
+        "future": true,
+        "plan": "5 mi long run, easy",
+        "run_miles": null,
         "strength": false
       }
     ]
   },
   "featured": "2026-11-24-run-940f6ad4",
   "sessions": [
+    {
+      "key": "2026-12-20-run-859f21fd",
+      "date": "2026-12-20",
+      "kind": "run",
+      "title": "5.5 mi long run",
+      "distance_mi": 2.01,
+      "duration_s": 1758,
+      "avg_hr": 121.0,
+      "peak_hr": 142.0,
+      "ascent_ft": 428.0,
+      "source": "Garmin recording"
+    },
+    {
+      "key": "2026-12-17-run-5ca8dda3",
+      "date": "2026-12-17",
+      "kind": "run",
+      "title": "3.5 mi easy",
+      "distance_mi": 4.54,
+      "duration_s": 3662,
+      "avg_hr": 113.0,
+      "peak_hr": 132.0,
+      "ascent_ft": 336.0,
+      "source": "Garmin recording"
+    },
+    {
+      "key": "2026-12-15-run-6adb70fd",
+      "date": "2026-12-15",
+      "kind": "run",
+      "title": "3 mi easy + 5 hill sprints (8 s)",
+      "distance_mi": 3.44,
+      "duration_s": 2678,
+      "avg_hr": 122.0,
+      "peak_hr": 144.0,
+      "ascent_ft": 445.0,
+      "source": "Garmin recording"
+    },
+    {
+      "key": "2026-12-13-run-5217b3f6",
+      "date": "2026-12-13",
+      "kind": "run",
+      "title": "6.5 mi long run",
+      "distance_mi": 4.0,
+      "duration_s": 3448,
+      "avg_hr": 112.0,
+      "peak_hr": 135.0,
+      "ascent_ft": 609.0,
+      "source": "Garmin recording"
+    },
+    {
+      "key": "2026-12-12-run-a8a269c4",
+      "date": "2026-12-12",
+      "kind": "run",
+      "title": "3 mi easy",
+      "distance_mi": 3.0,
+      "duration_s": 3039,
+      "avg_hr": 99.0,
+      "peak_hr": 122.0,
+      "ascent_ft": 270.0,
+      "source": "Garmin recording"
+    },
+    {
+      "key": "2026-12-09-run-0c553cc6",
+      "date": "2026-12-09",
+      "kind": "run",
+      "title": "Hill repeats",
+      "distance_mi": 4.04,
+      "duration_s": 3858,
+      "avg_hr": 121.0,
+      "peak_hr": 160.0,
+      "ascent_ft": 1004.0,
+      "source": "Garmin recording"
+    },
     {
       "key": "2026-12-06-run-5898c718",
       "date": "2026-12-06",
@@ -215,275 +294,6 @@
           "meters": 242
         }
       ]
-    },
-    {
-      "key": "2026-11-23-run-2574f1fd",
-      "date": "2026-11-23",
-      "kind": "run",
-      "title": "4 mi easy + 4 hill sprints (8 s)",
-      "distance_mi": 4.03,
-      "duration_s": 3742,
-      "avg_hr": 110.0,
-      "peak_hr": 132.0,
-      "ascent_ft": 585.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-22-run-4039c07b",
-      "date": "2026-11-22",
-      "kind": "run",
-      "title": "7 mi progression run",
-      "distance_mi": 7.01,
-      "duration_s": 6267,
-      "avg_hr": 111.0,
-      "peak_hr": 149.0,
-      "ascent_ft": 740.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-21-run-989794c3",
-      "date": "2026-11-21",
-      "kind": "run",
-      "title": "Four easy miles that stayed easy",
-      "distance_mi": 4.01,
-      "duration_s": 3015,
-      "avg_hr": 111.0,
-      "peak_hr": 126.0,
-      "ascent_ft": 319.0,
-      "source": "Garmin recording",
-      "review": {
-        "headline": "The easy run that held.",
-        "planned": "Four easy miles with my heart under 120 beats a minute, then six 8-second hill sprints.",
-        "observed": "My heart went over 120 once and came back down. That was 33 seconds over in four miles, at 12:31 a mile. Earlier that week I'd been over for 23 and 25 minutes.",
-        "decision": "Kai kept the 120 limit. Slow on easy days is how he wants me fresh for the hard ones, even when the pace stings.",
-        "next": "Sunday's 7-mile progression run.",
-        "reviewed_on": "2026-11-26",
-        "coach": "Kai · running"
-      },
-      "efforts": [
-        {
-          "seconds": 704,
-          "meters": 1609
-        },
-        {
-          "seconds": 777,
-          "meters": 1609
-        },
-        {
-          "seconds": 201,
-          "meters": 383
-        },
-        {
-          "seconds": 8,
-          "meters": 23
-        },
-        {
-          "seconds": 8,
-          "meters": 26
-        },
-        {
-          "seconds": 8,
-          "meters": 25
-        },
-        {
-          "seconds": 8,
-          "meters": 28
-        },
-        {
-          "seconds": 8,
-          "meters": 27
-        },
-        {
-          "seconds": 8,
-          "meters": 26
-        },
-        {
-          "seconds": 697,
-          "meters": 1609
-        },
-        {
-          "seconds": 334,
-          "meters": 729
-        },
-        {
-          "seconds": 3,
-          "meters": 10
-        }
-      ]
-    },
-    {
-      "key": "2026-11-20-run-810cfff2",
-      "date": "2026-11-20",
-      "kind": "run",
-      "title": "Threshold run",
-      "distance_mi": 6.11,
-      "duration_s": 4017,
-      "avg_hr": 130.0,
-      "peak_hr": 159.0,
-      "ascent_ft": 664.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-18-run-8e80f2f6",
-      "date": "2026-11-18",
-      "kind": "run",
-      "title": "6 mi easy",
-      "distance_mi": 6.01,
-      "duration_s": 5072,
-      "avg_hr": 116.0,
-      "peak_hr": 141.0,
-      "ascent_ft": 727.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-17-run-03065a46",
-      "date": "2026-11-17",
-      "kind": "run",
-      "title": "6 mi easy + 4 hill sprints (8 s)",
-      "distance_mi": 6.01,
-      "duration_s": 4751,
-      "avg_hr": 117.0,
-      "peak_hr": 137.0,
-      "ascent_ft": 613.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-16-run-aee2d966",
-      "date": "2026-11-16",
-      "kind": "run",
-      "title": "40 min easy",
-      "distance_mi": 2.65,
-      "duration_s": 2406,
-      "avg_hr": 97.0,
-      "peak_hr": 111.0,
-      "ascent_ft": 122.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-14-run-af58eb51",
-      "date": "2026-11-14",
-      "kind": "run",
-      "title": "15 × (45 s on/15 s off)",
-      "distance_mi": 3.09,
-      "duration_s": 2138,
-      "avg_hr": 110.0,
-      "peak_hr": 130.0,
-      "ascent_ft": 161.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-13-run-1a22127b",
-      "date": "2026-11-13",
-      "kind": "run",
-      "title": "3 mi easy + strides",
-      "distance_mi": 3.15,
-      "duration_s": 2820,
-      "avg_hr": 100.0,
-      "peak_hr": 118.0,
-      "ascent_ft": 217.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-12-run-b6fabec9",
-      "date": "2026-11-12",
-      "kind": "run",
-      "title": "30 × (1 on/1 off)",
-      "distance_mi": 6.25,
-      "duration_s": 4869,
-      "avg_hr": 110.0,
-      "peak_hr": 135.0,
-      "ascent_ft": 673.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-11-strength",
-      "date": "2026-11-11",
-      "kind": "strength",
-      "title": "Strength session",
-      "source": "Reported strength log",
-      "movements": [
-        {
-          "name": "Bench vs bands",
-          "load_lb": 150.0,
-          "reps": 1,
-          "sets": 1
-        }
-      ]
-    },
-    {
-      "key": "2026-11-11-run-e4b2fdeb",
-      "date": "2026-11-11",
-      "kind": "run",
-      "title": "6 mi easy (medium-long day)",
-      "distance_mi": 6.01,
-      "duration_s": 3910,
-      "avg_hr": 126.0,
-      "peak_hr": 152.0,
-      "ascent_ft": 681.0,
-      "source": "Garmin recording"
-    },
-    {
-      "key": "2026-11-09-strength",
-      "date": "2026-11-09",
-      "kind": "strength",
-      "title": "Strength session",
-      "source": "Reported strength log",
-      "movements": [
-        {
-          "name": "Box squat, close stance",
-          "load_lb": 295.0,
-          "reps": 1,
-          "sets": 1
-        },
-        {
-          "name": "Good morning",
-          "load_lb": 145.0,
-          "reps": 5,
-          "sets": 1
-        },
-        {
-          "name": "Barbell bent-over row",
-          "load_lb": 145.0,
-          "reps": 8,
-          "sets": 3
-        },
-        {
-          "name": "Standing calf raise",
-          "load_lb": 45.0,
-          "reps": 15,
-          "sets": 3
-        },
-        {
-          "name": "Weighted sit-ups",
-          "load_lb": 25.0,
-          "reps": 10,
-          "sets": 1
-        },
-        {
-          "name": "Weighted sit-ups",
-          "load_lb": 25.0,
-          "reps": 7,
-          "sets": 1
-        },
-        {
-          "name": "Banded leg curls",
-          "load_lb": null,
-          "reps": 50,
-          "sets": 2
-        }
-      ]
-    },
-    {
-      "key": "2026-11-09-run-2fa951c3",
-      "date": "2026-11-09",
-      "kind": "run",
-      "title": "5 mi easy + hill strides",
-      "distance_mi": 6.2,
-      "duration_s": 4534,
-      "avg_hr": 119.0,
-      "peak_hr": 147.0,
-      "ascent_ft": 724.0,
-      "source": "Garmin recording"
     }
   ]
 }

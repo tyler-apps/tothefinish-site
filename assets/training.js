@@ -17,14 +17,17 @@
   var preview=document.querySelector('#training-preview-latest');
   if(!preview)return;
   fetch('/data/training.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw Error('unavailable');return r.json();}).then(function(data){
-    var latest=data.sessions&&data.sessions[0]; if(!latest)return;
-    var label=new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
-    preview.querySelector('[data-training-date]').textContent=label.format(new Date(latest.date+'T12:00:00Z'))+' · '+(latest.kind==='run'?'run':'strength')+' recorded';
-    preview.querySelector('[data-training-title]').textContent=latest.title;
-    preview.querySelector('[data-training-miles]').textContent=String(data.week.recorded_miles);
-    preview.querySelector('[data-training-plan]').textContent=data.week.planned_miles==null?'Not set':String(data.week.planned_miles);
-    preview.querySelector('[data-training-note]').textContent=latest.review?latest.review.decision:'The journal keeps the recorded work and reviewed coaching notes together.';
-    preview.querySelector('[data-training-link]').href='/training/#'+encodeURIComponent(latest.key);
-    preview.querySelector('[data-training-asof]').textContent='Records checked '+label.format(new Date(data.as_of+'T12:00:00Z'))+'.';
-  }).catch(function(){/* Keep the explicitly dated, readable saved preview and journal link. */});
+    var week=data.week,list=preview.querySelector('[data-training-days]'); if(!week||!list||!week.days[0].plan)return;
+    function label(s,opts){opts.timeZone='UTC';return new Intl.DateTimeFormat('en-US',opts).format(new Date(s+'T12:00:00Z'));}
+    var short={month:'short',day:'numeric'};
+    preview.querySelector('[data-training-week]').textContent=label(week.start,short)+' to '+label(week.end,short);
+    list.replaceChildren.apply(list,week.days.map(function(d){
+      var li=document.createElement('li'),b=document.createElement('b'),s=document.createElement('span'),e=document.createElement('em');
+      b.textContent=label(d.date,{weekday:'short'});s.textContent=d.plan;e.textContent=d.run_miles?d.run_miles+' mi run':'';
+      if(d.run_miles)li.className='done';li.append(b,s,e);return li;
+    }));
+    var total=preview.querySelector('[data-training-total]'),n=document.createElement('b');n.textContent=String(week.recorded_miles);
+    total.replaceChildren(n,document.createTextNode(week.planned_miles==null?' miles run so far':' of '+week.planned_miles+' miles run so far'));
+    preview.querySelector('[data-training-asof]').textContent='Watch checked '+label(data.as_of,{month:'long',day:'numeric',year:'numeric'})+'.';
+  }).catch(function(){/* Keep the explicitly dated, readable saved week and journal link. */});
 })();
